@@ -1,3 +1,4 @@
+![Robi Datathon 2019](https://axiata.com/datathon/bd/img/fbshare.png)
 # Robi Axiata Datathon 2019 Problem Set Solution
 Organised by Robi Axiata Ltd. and supported by Axiata Analytics, Datathon Bangladesh 2019 was Bangladesh’s first and biggest datathon revolving around the role of Big Data and Machine Learning in solving business problems.
 ## Find the Top 5 User by Total Revenue (Point 1)
