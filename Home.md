@@ -4,6 +4,8 @@ Organised by Robi Axiata Ltd. and supported by Axiata Analytics, Datathon Bangla
 ## Find the Top 5 User by Total Revenue (Point 1)
 ### Strategy
 First, we need to go through to the Data Description and understand the relationship between different fields and tables and how to get the desired data from SQL.
+### ETL vs ELT
+![ELT vs ETL](https://slideplayer.com/slide/12441042/74/images/6/ETL+vs+ELT+When+to+use+ELT+When+to+use+ETL.jpg)
 ### ER Diagram
 This is the ER Diagram between the two relevant tables to understand the relationship and brainstorm the probable SQL command to get the desired data.
 ### SQL Command
