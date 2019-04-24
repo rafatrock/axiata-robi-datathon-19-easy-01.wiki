@@ -11,6 +11,7 @@ First, we need to go through to the Data Description and understand the relation
 
 ```CSV
 week_22_35_revenue_sample_1.csv
+1.49 GB
 
 ```
 | Fields  | Explanation |
