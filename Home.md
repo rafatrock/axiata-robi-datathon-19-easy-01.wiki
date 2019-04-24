@@ -15,7 +15,7 @@ week_22_35_revenue_sample_1.csv
 ```
 | Fields  | Explanation |
 | ------------- | ------------- |
-| **msisdn  **| Phone Number  |
+| **msisdn** | Phone Number  |
 | **week_number**  | Week number in 2016  |
 | **revenue_usd**  | MSISDN revenue from week 22 to week 35  |
 
