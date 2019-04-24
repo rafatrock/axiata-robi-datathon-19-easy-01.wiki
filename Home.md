@@ -9,18 +9,21 @@ Through this contest, the organiser provided 3 sets of problems on the real data
 First, we need to go through to the Data Description and understand the relationship between different fields and tables and how to get the desired data from SQL.
 ### Data Description
 
+```CSV
 week_22_35_revenue_sample_1.csv
 
+```
 | Fields  | Explanation |
 | ------------- | ------------- |
-| msisdn  | Phone Number  |
-| week_number  | Content Cell  |
-| revenue_usd  | Content Cell  |
+| **msisdn  **| Phone Number  |
+| **week_number**  | Week number in 2016  |
+| **revenue_usd**  | MSISDN revenue from week 22 to week 35  |
 
 ### ETL vs ELT
 ![ELT vs ETL](https://slideplayer.com/slide/12441042/74/images/6/ETL+vs+ELT+When+to+use+ELT+When+to+use+ETL.jpg)
+As we have a large volume of data we would prefer to go with `ELT `or `Extract, Load and Transform` approach. So, we will directly load data to the cloud infrastructure and use available techniques to transform data into a meaningful format and then load to the data warehouse for further SQL and ML operations.
 ### ER Diagram
-This is the ER Diagram between the two relevant tables to understand the relationship and brainstorm the probable SQL command to get the desired data.
+This is the ER Diagram between tables to understand the relationship and brainstorm the probable SQL command to get the desired data.
 ### SQL Command
 ```SQL
 SELECT msisdn as user, SUM (revenue_usd) as total 
