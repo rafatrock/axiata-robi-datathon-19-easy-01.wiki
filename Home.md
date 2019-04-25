@@ -25,12 +25,13 @@ Before we look at the data description, let's look at the dataset for this probl
 
 ### Data Description
 
-```
+
 | Fields  | Explanation |
 | ------------- | ------------- |
 | **msisdn** | Phone Number  |
 | **week_number**  | Week number in 2016  |
 | **revenue_usd**  | MSISDN revenue from week 22 to week 35  |
+
 
 ### ETL vs ELT
 ![ELT vs ETL](https://blog.panoply.io/hubfs/Blog_images/http%20images%20to%20https/elt-processes-described---x----1000-420x---.jpg)
