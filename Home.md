@@ -5,6 +5,11 @@ Organised by Robi Axiata Ltd. and supported by Axiata Analytics, Datathon Bangla
 
 Through this contest, the organiser provided 3 sets of problems on the real dataset which was properly anonymised, randomised and masked so that none can retrieve any private or sensitive information from this dataset.
 
+## Terms and Conditions
+```
+https://axiata.com/datathon/bd/axiata-datathon-terms-and-conditions.pdf
+```
+
 ## Problem 01: Find the Top 5 User by Total Revenue
 
 ### Objective
